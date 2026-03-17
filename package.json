@@ -1,6 +1,12 @@
 {
   "name": "applyhuman",
   "private": true,
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0"
+  },
+  "engines": {
+    "node": "20.x"
+  },
   "scripts": {
     "install:all": "npm --prefix backend install && npm --prefix applyhuman-react install",
     "dev": "concurrently -n web,api -c cyan,magenta \"npm --prefix applyhuman-react run dev\" \"npm --prefix backend run dev\"",

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm ci --production=false && npm --prefix applyhuman-react ci --production=false",
+  "buildCommand": "npm run build",
+  "outputDirectory": "applyhuman-react/dist"
+}
