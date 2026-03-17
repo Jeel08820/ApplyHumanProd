@@ -1,0 +1,13 @@
+{
+  "name": "applyhuman",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix applyhuman-react install",
+    "dev": "concurrently -n web,api -c cyan,magenta \"npm --prefix applyhuman-react run dev\" \"npm --prefix backend run dev\"",
+    "build": "npm --prefix applyhuman-react run build",
+    "start": "npm --prefix backend run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
